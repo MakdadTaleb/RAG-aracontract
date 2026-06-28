@@ -1,0 +1,27 @@
+# requirements.txt
+fastapi
+uvicorn[standard]
+pydantic
+pydantic-settings
+
+# RAG
+qdrant-client
+sentence-transformers
+rank-bm25
+langchain
+langchain-community
+
+# LLM
+transformers
+torch
+accelerate
+bitsandbytes
+
+# PDF
+PyMuPDF
+pdf2image
+pytesseract
+
+# Utils
+python-multipart
+aiofiles

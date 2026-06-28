@@ -1,0 +1,30 @@
+aracontract/
+├── app/
+│   ├── __init__.py
+│   ├── main.py              # FastAPI entry point
+│   ├── core/
+│   │   ├── __init__.py
+│   │   ├── config.py        # Settings & environment variables
+│   │   └── dependencies.py  # Dependency injection
+│   ├── api/
+│   │   ├── __init__.py
+│   │   └── v1/
+│   │       ├── __init__.py
+│   │       ├── router.py    # يجمع كل الـ routers
+│   │       ├── contracts.py # /contracts endpoints
+│   │       └── sessions.py  # /sessions endpoints
+│   ├── schemas/
+│   │   ├── __init__.py
+│   │   ├── contract.py      # Pydantic models للـ request/response
+│   │   └── session.py
+│   ├── services/
+│   │   ├── __init__.py
+│   │   ├── extractor.py     # PDF text extraction
+│   │   └── rag_service.py   # RAG business logic (يستدعي advanced_rag.py)
+│   └── middleware/
+│       ├── __init__.py
+│       └── logging.py       # Request logging
+├── advanced_rag.py          # RAG core (الكود السابق)
+├── .env                     # Environment variables
+├── requirements.txt
+└── Dockerfile
